@@ -1,0 +1,157 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f4f6f9;
+  color: #1f2937;
+  line-height: 1.6;
+}
+
+.container {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+.navbar {
+  background-color: #1e3a8a;
+  color: #ffffff;
+  padding: 14px 0;
+}
+
+.nav-flex {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.brand {
+  font-size: 1.25rem;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.nav-link {
+  color: #e0e7ff;
+  text-decoration: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+}
+
+.nav-link.active,
+.nav-link:hover {
+  background-color: #ffffff;
+  color: #1e3a8a;
+  font-weight: bold;
+}
+
+.btn-print {
+  background-color: #f59e0b;
+  color: #111827;
+  border: none;
+  padding: 7px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.card {
+  background-color: #ffffff;
+  margin-top: 24px;
+  padding: 28px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.subtitle {
+  color: #4b5563;
+  margin-top: 4px;
+}
+
+.contact {
+  font-size: 0.95rem;
+  color: #374151;
+  margin-top: 6px;
+}
+
+.block {
+  margin-top: 22px;
+  border-top: 1px solid #e5e7eb;
+  padding-top: 14px;
+}
+
+.toggle-heading {
+  color: #1e3a8a;
+  cursor: pointer;
+  margin-bottom: 8px;
+}
+
+.info-table,
+.biodata-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 12px;
+}
+
+.info-table th,
+.info-table td,
+.biodata-table th,
+.biodata-table td {
+  border: 1px solid #cbd5e1;
+  padding: 10px 12px;
+  text-align: left;
+}
+
+.info-table th,
+.biodata-table th {
+  background-color: #eff6ff;
+  color: #1e3a8a;
+  width: 30%;
+}
+
+.skill-list,
+.block-content ul {
+  padding-left: 20px;
+}
+
+.block-content li {
+  margin-bottom: 6px;
+}
+
+.declaration {
+  margin-top: 20px;
+  padding: 12px;
+  background-color: #f8fafc;
+  border-left: 4px solid #1e3a8a;
+}
+
+.footer {
+  text-align: center;
+  color: #6b7280;
+  font-size: 0.9rem;
+  padding: 20px 0 32px;
+}
+
+@media print {
+  .navbar,
+  .footer,
+  .btn-print {
+    display: none;
+  }
+
+  .card {
+    box-shadow: none;
+    margin-top: 0;
+    padding: 0;
+  }
+}
